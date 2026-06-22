@@ -37,7 +37,7 @@ Para informações mais detalhadas sobre o funcionamento dos sockets, decisões 
 
 [Ler documento completo](docs/socket.pdf)
 
-[Vídeo explicativo](youtube.com/)
+[Vídeo explicativo](https://www.youtube.com/watch?v=y-3eakQpemc)
 
 ---
 
